@@ -26,3 +26,4 @@
  * https://docs.astar.network/docs/build/
  * https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Frpc.astar.network#/explorer
  * https://wiki.polkadot.network/
+ * https://theastarbulletin.news/hands-on-for-astar-network-beginers-be4fa8ec478c
