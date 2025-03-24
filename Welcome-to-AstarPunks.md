@@ -28,3 +28,4 @@ Discordに入ってみてください。
  * https://docs.astar.network/docs/getting-started
  * https://docs.astar.network/docs/build/
  * https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Frpc.astar.network#/explorer
+ * https://wiki.polkadot.network/
