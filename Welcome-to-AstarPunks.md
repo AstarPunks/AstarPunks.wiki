@@ -25,5 +25,5 @@ Discordに入ってみてください。
 ### 参考文献
 
  * https://astar.network/ja
-
+ * https://docs.astar.network/docs/getting-started
 
