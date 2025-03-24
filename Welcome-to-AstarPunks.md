@@ -27,3 +27,4 @@ Discordに入ってみてください。
  * https://astar.network/ja
  * https://docs.astar.network/docs/getting-started
  * https://docs.astar.network/docs/build/
+ * https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Frpc.astar.network#/explorer
