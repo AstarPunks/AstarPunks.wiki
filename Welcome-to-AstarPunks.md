@@ -26,4 +26,4 @@ Discordに入ってみてください。
 
  * https://astar.network/ja
  * https://docs.astar.network/docs/getting-started
-
+ * https://docs.astar.network/docs/build/
