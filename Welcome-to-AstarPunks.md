@@ -17,7 +17,7 @@
 
 ### 何から始めたらいいですか？
 
- * https://discord.gg/yfYk5e7G
+ * https://discord.gg/CYjEY5bJfY
 
 ### 参考文献
 
