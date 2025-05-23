@@ -1,1 +1,2 @@
  * [アスターパンクスへようこそ！](https://github.com/AstarPunks/AstarPunks/wiki/Welcome-to-AstarPunks)
+ * [アスターパンクスへようこそ！](https://github.com/AstarPunks/AstarPunks/wiki/AstarForum%E3%81%A7%E4%BD%BF%E7%94%A8%E3%81%A7%E3%81%8D%E3%82%8B%E8%A8%98%E6%B3%95)
