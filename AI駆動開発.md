@@ -1,4 +1,4 @@
-# cursorの起動
+## cursorの起動
 
 ```
 $ cursor .
