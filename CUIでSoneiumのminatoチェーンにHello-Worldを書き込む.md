@@ -231,6 +231,12 @@ To exit, press ctrl-d or type exit
 >
 ```
 
+## アカウントの一覧を確認
+
+```
+> eth.accounts
+["0x03e4f3d3f8c36ede7fb5c3d532bcf4d4729266a2"]
+```
 
 
 
