@@ -237,6 +237,14 @@ To exit, press ctrl-d or type exit
 > eth.accounts
 ["0x03e4f3d3f8c36ede7fb5c3d532bcf4d4729266a2"]
 ```
+## アカウントの残高を確認
+
+```
+> web3.fromWei(eth.getBalance(eth.accounts[0]), "ether")
+0
+```
+
+
 
 
 
