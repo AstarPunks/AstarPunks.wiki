@@ -178,6 +178,19 @@ contract DeployHelloWorld is Script {
 
 # op-geth にアカウントを作成
 
+## コンテナに入る
+
+```
+root@minato:~# cd soneium-minato-node/
+root@minato:~/soneium-minato-node# docker exec -it soneium-minato-node-op-geth-minato-1 sh
+/ # ps
+PID   USER     TIME  COMMAND
+    1 root      0:18 geth --datadir=/data/optimism --http --http.corsdomain=* --http.vhosts=* --http.addr=0.0.0.0 --http.api=web3,debug,eth,t
+   37 root      0:00 sh
+   43 root      0:00 ps
+/ #
+```
+
 
 
 
