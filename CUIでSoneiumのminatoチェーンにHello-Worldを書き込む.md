@@ -178,7 +178,7 @@ contract DeployHelloWorld is Script {
 
 # op-geth にアカウントを作成
 
-## コンテナに入る
+## op-gethノードのコンテナに入る
 
 ```
 root@minato:~# cd soneium-minato-node/
