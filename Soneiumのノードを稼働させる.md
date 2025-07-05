@@ -211,6 +211,8 @@ root@minato:~/soneium-minato-node# diff -ur sample.env .env
  METRICS_PORT=7310
 ```
 
+# minatoノードを起動する
+
 ```
 root@minato:~/soneium-minato-node# docker compose up -d
 WARN[0000] /root/soneium-minato-node/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion
