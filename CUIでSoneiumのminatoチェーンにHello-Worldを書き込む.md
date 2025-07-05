@@ -176,6 +176,8 @@ contract DeployHelloWorld is Script {
 ^C
 ```
 
+# op-geth にアカウントを作成
+
 
 
 
