@@ -191,7 +191,7 @@ PID   USER     TIME  COMMAND
 / #
 ```
 
-## アカウントを作成する
+## op-gethノードにアカウントを作成する
 
 ```
 / # geth account new --datadir /data/optimism
