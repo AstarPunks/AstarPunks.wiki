@@ -280,6 +280,43 @@ docker compose logs -f op-node-minato
 docker compose logs -f op-geth-minato    
 ```
 
+# デフォルト初期起動時のリッスンポート一覧
+
+```
+root@minato:~/soneium-minato-node# netstat -lnp
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 127.0.0.53:53           0.0.0.0:*               LISTEN      3707/systemd-resolv
+tcp        0      0 0.0.0.0:30303           0.0.0.0:*               LISTEN      14986/docker-proxy
+tcp        0      0 0.0.0.0:8551            0.0.0.0:*               LISTEN      14970/docker-proxy
+tcp        0      0 0.0.0.0:8545            0.0.0.0:*               LISTEN      14941/docker-proxy
+tcp        0      0 0.0.0.0:8546            0.0.0.0:*               LISTEN      14955/docker-proxy
+tcp        0      0 0.0.0.0:9545            0.0.0.0:*               LISTEN      15071/docker-proxy
+tcp        0      0 0.0.0.0:9222            0.0.0.0:*               LISTEN      15053/docker-proxy
+tcp        0      0 0.0.0.0:7310            0.0.0.0:*               LISTEN      15035/docker-proxy
+tcp        0      0 127.0.0.54:53           0.0.0.0:*               LISTEN      3707/systemd-resolv
+tcp        0      0 0.0.0.0:6060            0.0.0.0:*               LISTEN      14926/docker-proxy
+tcp        0      0 0.0.0.0:5355            0.0.0.0:*               LISTEN      3707/systemd-resolv
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      7700/sshd: /usr/sbi
+tcp6       0      0 :::30303                :::*                    LISTEN      14994/docker-proxy
+tcp6       0      0 :::8551                 :::*                    LISTEN      14978/docker-proxy
+tcp6       0      0 :::8545                 :::*                    LISTEN      14947/docker-proxy
+tcp6       0      0 :::8546                 :::*                    LISTEN      14962/docker-proxy
+tcp6       0      0 :::9545                 :::*                    LISTEN      15078/docker-proxy
+tcp6       0      0 :::9222                 :::*                    LISTEN      15062/docker-proxy
+tcp6       0      0 :::7310                 :::*                    LISTEN      15043/docker-proxy
+tcp6       0      0 :::6060                 :::*                    LISTEN      14933/docker-proxy
+tcp6       0      0 :::5355                 :::*                    LISTEN      3707/systemd-resolv
+tcp6       0      0 :::22                   :::*                    LISTEN      7700/sshd: /usr/sbi
+udp        0      0 0.0.0.0:5355            0.0.0.0:*                           3707/systemd-resolv
+udp        0      0 127.0.0.54:53           0.0.0.0:*                           3707/systemd-resolv
+udp        0      0 127.0.0.53:53           0.0.0.0:*                           3707/systemd-resolv
+udp        0      0 172.31.44.158:68        0.0.0.0:*                           2422/systemd-networ
+udp6       0      0 :::5355                 :::*                                3707/systemd-resolv
+```
+
+
+
 
 # 参考文献
 
