@@ -45,6 +45,7 @@ bash
 
 # 参考文献
 
+ * https://docs.soneium.org/docs/builders/node
  * https://note.com/tksarahweb3/n/n97bfc88271b7
 
 
