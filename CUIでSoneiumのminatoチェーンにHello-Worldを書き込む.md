@@ -219,7 +219,16 @@ Path of the secret key file: /data/optimism/keystore/UTC--2025-07-05T14-06-25.40
 ## Gethコンソールに入る
 
 ```
+root@minato:~/soneium-minato-node# docker exec -it soneium-minato-node-op-geth-minato-1 geth attach /data/optimism/geth.ipc
+Welcome to the Geth JavaScript console!
 
+instance: Geth/v1.101503.2-stable-37be9e05/linux-amd64/go1.24.2
+at block: 0 (Fri Aug 09 2024 09:05:36 GMT+0000 (UTC))
+ datadir: /data/optimism
+ modules: admin:1.0 debug:1.0 engine:1.0 eth:1.0 miner:1.0 net:1.0 rpc:1.0 txpool:1.0 web3:1.0
+
+To exit, press ctrl-d or type exit
+>
 ```
 
 
