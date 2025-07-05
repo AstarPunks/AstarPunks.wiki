@@ -247,6 +247,14 @@ op-geth-minato-1  | INFO [07-05|10:07:21.129] Chain ID:  1946 (soneium-minato)
 op-geth-minato-1  | INFO [07-05|10:07:21.129] Consensus: Optimism
 ```
 
+# ドキュメントの指示に従って docker compose up を実行すると、2 つのノードが起動します。
+
+```
+root@minato:~/soneium-minato-node# docker ps
+CONTAINER ID   IMAGE                                                                 COMMAND                  CREATED          STATUS          PORTS                                                                                                                                                                                                                   NAMES
+5107dd8f15e1   us-docker.pkg.dev/oplabs-tools-artifacts/images/op-geth:v1.101503.2   "geth --datadir=/dat…"   38 minutes ago   Up 38 minutes   0.0.0.0:6060->6060/tcp, [::]:6060->6060/tcp, 0.0.0.0:8545-8546->8545-8546/tcp, [::]:8545-8546->8545-8546/tcp, 0.0.0.0:8551->8551/tcp, [::]:8551->8551/tcp, 0.0.0.0:30303->30303/tcp, [::]:30303->30303/tcp, 30303/udp   soneium-minato-node-op-geth-minato-1
+d387b20cc8dd   us-docker.pkg.dev/oplabs-tools-artifacts/images/op-node:v1.13.0       "op-node --l1=https:…"   38 minutes ago   Up 38 minutes   0.0.0.0:7310->7310/tcp, [::]:7310->7310/tcp, 0.0.0.0:9222->9222/tcp, [::]:9222->9222/tcp, 0.0.0.0:9545->9545/tcp, [::]:9545->9545/tcp                                                                                   soneium-minato-node-op-node-minato-1
+```
 
 
 # 参考文献
