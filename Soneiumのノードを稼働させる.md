@@ -7,7 +7,7 @@
 # SSH接続の確認
 
 ```
-$ ssh -i minato.pem admin@15.168.166.10
+$ ssh -i minato.pem admin@18.183.134.33
 Linux ip-172-31-18-41 6.1.0-32-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.129-1 (2025-03-06) x86_64
 
 The programs included with the Debian GNU/Linux system are free software;
