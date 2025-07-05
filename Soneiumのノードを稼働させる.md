@@ -233,6 +233,20 @@ WARN[0000] /root/soneium-minato-node/docker-compose.yml: the attribute `version`
  ✔ Container soneium-minato-node-op-geth-minato-1  Started                                                         0.7s
 ```
 
+# minatoノードのログを確認する
+
+```
+root@minato:~/soneium-minato-node# docker compose logs -f op-geth-minato
+WARN[0000] /root/soneium-minato-node/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion
+op-geth-minato-1  | INFO [07-05|10:07:20.470] Starting geth on an OP network...        network=soneium-minato-sepolia
+op-geth-minato-1  | INFO [07-05|10:07:20.470] Bumping default cache on mainnet         provided=1024 updated=4096
+op-geth-minato-1  | INFO [07-05|10:07:20.471] Maximum peer count                       ETH=100 total=100
+op-geth-minato-1  | INFO [07-05|10:07:20.473] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+(snip)
+op-geth-minato-1  | INFO [07-05|10:07:21.129] Chain ID:  1946 (soneium-minato)
+op-geth-minato-1  | INFO [07-05|10:07:21.129] Consensus: Optimism
+```
+
 
 
 # 参考文献
