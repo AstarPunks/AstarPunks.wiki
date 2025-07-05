@@ -186,11 +186,29 @@ root@minato:~/soneium-minato-node# openssl rand -hex 32 > jwt.txt
 root@minato:~/soneium-minato-node# mv sample.env .env
 ```
 
- * およびL1_URLパラメータを編集しますL1_BEACON。
+# 環境変数を環境に合わせて書き換える
 
 ```
-L1_URL=https://18.183.134.33
-L1_BEACON=https://18.183.134.33
+root@minato:~/soneium-minato-node# diff -ur sample.env .env
+--- sample.env  2025-07-05 10:21:35.975461331 +0000
++++ .env        2025-07-05 10:07:11.658570234 +0000
+@@ -1,5 +1,5 @@
+-L1_URL=https://sepolia-l1.url
+-L1_BEACON=https://sepolia-beacon-l1.url
++L1_URL=https://ethereum-sepolia-rpc.publicnode.com
++L1_BEACON=https://sepolia.beaconstate.info
+ L2_URL=http://op-geth-minato:8551
+ RPC_ADDR=127.0.0.1
+ RPC_PORT=9545
+@@ -11,7 +11,7 @@
+ P2P_PRIV_PATH=/data/optimism/p2p.key
+ P2P_DISCOVERY_PATH=/data/optimism/p2p.db
+ P2P_PEERSTORE_PATH=/data/optimism/p2p-peerstore.db
+-P2P_ADVERTISE_IP=<Node Public IP>
++P2P_ADVERTISE_IP=18.183.134.33
+ OP_NODE_P2P_PEER_BANNING=false
+ METRICS_ENABLED=true
+ METRICS_PORT=7310
 ```
 
 ```
