@@ -30,4 +30,12 @@ root@minato:~# sudo apt install -y build-essential curl wget git clang pkg-confi
 
  * rustのインストール
 
+```
+curl https://sh.rustup.rs -sSf | sh
+source $HOME/.cargo/env
+rustup update nightly
+rustup target add wasm32-unknown-unknown --toolchain nightly
+```
+
+
 
