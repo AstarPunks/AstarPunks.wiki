@@ -46,12 +46,87 @@ foundryup: use - anvil 1.2.3-stable (a813a2cee7 2025-06-08T15:42:40.147013149Z)
 foundryup: use - chisel 1.2.3-stable (a813a2cee7 2025-06-08T15:42:40.147013149Z)
 ```
 
-#  プロジェクト作成
+#  Hello Jungleプロジェクト作成
 
 ```
-mkdir hello-jungle
-cd hello-jungle
-forge init
+root@minato:~# mkdir hello-jungle
+root@minato:~# cd hello-jungle
+root@minato:~/hello-jungle# forge init
+root@minato:~/hello-jungle# tree
+.
+├── README.md
+├── foundry.toml
+├── lib
+│   └── forge-std
+│       ├── CONTRIBUTING.md
+│       ├── LICENSE-APACHE
+│       ├── LICENSE-MIT
+│       ├── README.md
+│       ├── foundry.toml
+│       ├── package.json
+│       ├── scripts
+│       │   └── vm.py
+│       ├── src
+│       │   ├── Base.sol
+│       │   ├── Script.sol
+│       │   ├── StdAssertions.sol
+│       │   ├── StdChains.sol
+│       │   ├── StdCheats.sol
+│       │   ├── StdConstants.sol
+│       │   ├── StdError.sol
+│       │   ├── StdInvariant.sol
+│       │   ├── StdJson.sol
+│       │   ├── StdMath.sol
+│       │   ├── StdStorage.sol
+│       │   ├── StdStyle.sol
+│       │   ├── StdToml.sol
+│       │   ├── StdUtils.sol
+│       │   ├── Test.sol
+│       │   ├── Vm.sol
+│       │   ├── console.sol
+│       │   ├── console2.sol
+│       │   ├── interfaces
+│       │   │   ├── IERC1155.sol
+│       │   │   ├── IERC165.sol
+│       │   │   ├── IERC20.sol
+│       │   │   ├── IERC4626.sol
+│       │   │   ├── IERC6909.sol
+│       │   │   ├── IERC721.sol
+│       │   │   ├── IERC7540.sol
+│       │   │   ├── IERC7575.sol
+│       │   │   └── IMulticall3.sol
+│       │   └── safeconsole.sol
+│       └── test
+│           ├── CommonBase.t.sol
+│           ├── StdAssertions.t.sol
+│           ├── StdChains.t.sol
+│           ├── StdCheats.t.sol
+│           ├── StdConstants.t.sol
+│           ├── StdError.t.sol
+│           ├── StdJson.t.sol
+│           ├── StdMath.t.sol
+│           ├── StdStorage.t.sol
+│           ├── StdStyle.t.sol
+│           ├── StdToml.t.sol
+│           ├── StdUtils.t.sol
+│           ├── Vm.t.sol
+│           ├── compilation
+│           │   ├── CompilationScript.sol
+│           │   ├── CompilationScriptBase.sol
+│           │   ├── CompilationTest.sol
+│           │   └── CompilationTestBase.sol
+│           └── fixtures
+│               ├── broadcast.log.json
+│               ├── test.json
+│               └── test.toml
+├── script
+│   └── Counter.s.sol
+├── src
+│   └── Counter.sol
+└── test
+    └── Counter.t.sol
+
+12 directories, 60 files
 ```
 
 
