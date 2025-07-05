@@ -193,6 +193,10 @@ L1_URL=https://18.183.134.33
 L1_BEACON=https://18.183.134.33
 ```
 
+```
+root@minato:~/soneium-minato-node# docker compose up -d
+```
+
 
 
 # 参考文献
