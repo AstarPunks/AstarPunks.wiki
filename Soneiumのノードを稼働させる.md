@@ -37,5 +37,17 @@ rustup update nightly
 rustup target add wasm32-unknown-unknown --toolchain nightly
 ```
 
+ * GitHubからノードのソースを取得
+bash
+コピーする
+編集する
+
+
+# 参考文献
+
+ * https://note.com/tksarahweb3/n/n97bfc88271b7
+
+
+
 
 
