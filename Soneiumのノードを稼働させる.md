@@ -174,7 +174,24 @@ METRICS_PORT=7310
 ^C
 ```
 
+# JWTシークレットを生成する
 
+```
+root@minato:~/soneium-minato-node# openssl rand -hex 32 > jwt.txt
+```
+
+# 環境変数を設定する
+
+```
+root@minato:~/soneium-minato-node# mv sample.env .env
+```
+
+ * およびL1_URLパラメータを編集しますL1_BEACON。
+
+```
+L1_URL=https://18.183.134.33
+L1_BEACON=https://18.183.134.33
+```
 
 
 
