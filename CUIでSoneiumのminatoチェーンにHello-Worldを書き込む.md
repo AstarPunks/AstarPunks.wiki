@@ -131,6 +131,31 @@ root@minato:~/hello-jungle# tree
 
 # コントラクト作成
 
+```
+root@minato:~/hello-jungle# ls -l src/HelloWorld.sol
+ls: cannot access 'src/HelloWorld.sol': No such file or directory
+root@minato:~/hello-jungle# cat > src/HelloWorld.sol
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+contract HelloWorld {
+    string public message;
+
+    constructor(string memory _msg) {
+        message = _msg;
+    }
+
+    function setMessage(string memory _msg) public {
+        message = _msg;
+    }
+
+    function getMessage() public view returns (string memory) {
+        return message;
+    }
+}
+^C
+```
+
 
 
 
