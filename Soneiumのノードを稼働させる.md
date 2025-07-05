@@ -256,6 +256,30 @@ CONTAINER ID   IMAGE                                                            
 d387b20cc8dd   us-docker.pkg.dev/oplabs-tools-artifacts/images/op-node:v1.13.0       "op-node --l1=https:…"   38 minutes ago   Up 38 minutes   0.0.0.0:7310->7310/tcp, [::]:7310->7310/tcp, 0.0.0.0:9222->9222/tcp, [::]:9222->9222/tcp, 0.0.0.0:9545->9545/tcp, [::]:9545->9545/tcp                                                                                   soneium-minato-node-op-node-minato-1
 ```
 
+#  op-geth-minato（実行クライアント）
+
+ * Soneium L2チェーンの「Ethereum実装部分」
+ * スマートコントラクトの実行やトランザクション処理を担当
+ * JSON-RPC（例：localhost:8545）の受け口でもある
+ * ローカル状態を保持して実際に EVM を動かしている
+ * ログの確認方法
+
+```
+docker compose logs -f op-node-minato
+```
+
+#  op-node-minato（ロールアップノード）
+
+ * L2ネットワークにおける状態管理とL1（Sepolia）との同期処理を担う
+ * L1ブロックから新しいL2ブロックを構築したり検証したりする
+ * 他のノードとピアリングして L2 の一貫性を保つ
+ * op-geth に対して、状態遷移を指示する役割もある
+ * ログの確認方法
+
+```
+docker compose logs -f op-geth-minato    
+```
+
 
 # 参考文献
 
