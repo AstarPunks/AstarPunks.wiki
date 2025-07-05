@@ -214,6 +214,13 @@ Path of the secret key file: /data/optimism/keystore/UTC--2025-07-05T14-06-25.40
 
 パスワードは'HelloJungle!'を設定
 
+# GethコンソールでETH送金
+
+## Gethコンソールに入る
+
+```
+
+```
 
 
 
