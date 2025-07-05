@@ -19,28 +19,36 @@ permitted by applicable law.
 admin@ip-172-31-18-41:~$
 ````
 
-# minatoノードの構築
-
- * 依存パッケージのインストール
+# dockerの構築
 
 ```
-root@minato:~# sudo apt install -y build-essential curl wget git clang pkg-config libssl-dev \
-  libclang-dev llvm lz4 unzip make cmake
-```
+# 1. パッケージ情報を更新
+sudo apt-get update
 
- * rustのインストール
+# 2. 必要なパッケージをインストール
+sudo apt-get install -y ca-certificates curl gnupg
 
-```
-curl https://sh.rustup.rs -sSf | sh
-source $HOME/.cargo/env
-rustup update nightly
-rustup target add wasm32-unknown-unknown --toolchain nightly
-```
+# 3. Docker GPGキー用ディレクトリを作成
+sudo install -m 0755 -d /etc/apt/keyrings
 
- * GitHubからノードのソースを取得
-bash
-コピーする
-編集する
+# 4. DockerのGPGキーを取得
+curl -fsSL https://download.docker.com/linux/debian/gpg | sudo tee /etc/apt/keyrings/docker.asc > /dev/null
+
+# 5. GPGキーに適切なパーミッションを付与
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+
+# 6. Dockerリポジトリを追加（UbuntuではなくDebianに修正）
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian \
+  $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
+  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+
+# 7. パッケージ情報を更新
+sudo apt-get update
+
+# 8. Docker関連パッケージをインストール
+sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+```
 
 
 # 参考文献
