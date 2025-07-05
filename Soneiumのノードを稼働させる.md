@@ -4,4 +4,18 @@
 
 ![image](https://github.com/user-attachments/assets/050dfbc8-17ce-44e3-aa21-4d483199b949)
 
+# SSH接続の確認
+
+```
+$ ssh -i minato.pem admin@15.168.166.10
+Linux ip-172-31-18-41 6.1.0-32-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.129-1 (2025-03-06) x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+admin@ip-172-31-18-41:~$
+````
 
