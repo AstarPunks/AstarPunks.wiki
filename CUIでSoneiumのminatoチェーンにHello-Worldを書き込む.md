@@ -129,7 +129,7 @@ root@minato:~/hello-jungle# tree
 12 directories, 60 files
 ```
 
-# コントラクト作成
+# Hello Worldコントラクトの作成
 
 ```
 root@minato:~/hello-jungle# ls -l src/HelloWorld.sol
