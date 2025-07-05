@@ -191,6 +191,30 @@ PID   USER     TIME  COMMAND
 / #
 ```
 
+## アカウントを作成する
+
+```
+/ # geth account new --datadir /data/optimism
+INFO [07-05|14:06:01.741] Maximum peer count                       ETH=50 total=50
+INFO [07-05|14:06:01.744] Smartcard socket not found, disabling    err="stat /run/pcscd/pcscd.comm: no such file or directory"
+Your new account is locked with a password. Please give a password. Do not forget this password.
+Password:
+Repeat password:
+
+Your new key was generated
+
+Public address of the key:   0x03E4f3D3f8C36eDe7fB5c3D532bCf4d4729266a2
+Path of the secret key file: /data/optimism/keystore/UTC--2025-07-05T14-06-25.408443251Z--03e4f3d3f8c36ede7fb5c3d532bcf4d4729266a2
+
+- You can share your public address with anyone. Others need it to interact with you.
+- You must NEVER share the secret key with anyone! The key controls access to your funds!
+- You must BACKUP your key file! Without the key, it's impossible to access account funds!
+- You must REMEMBER your password! Without the password, it's impossible to decrypt the key!
+```
+
+パスワードは'HelloJungle!'を設定
+
+
 
 
 
