@@ -21,9 +21,13 @@ admin@ip-172-31-18-41:~$
 
 # minatoノードの構築
 
+ * 依存パッケージのインストール
+
 ```
 root@minato:~# sudo apt install -y build-essential curl wget git clang pkg-config libssl-dev \
   libclang-dev llvm lz4 unzip make cmake
 ```
+
+ * rustのインストール
 
 
