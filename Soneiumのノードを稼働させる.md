@@ -195,6 +195,22 @@ L1_BEACON=https://18.183.134.33
 
 ```
 root@minato:~/soneium-minato-node# docker compose up -d
+WARN[0000] /root/soneium-minato-node/docker-compose.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion
+[+] Running 7/7
+ ✔ op-geth-minato Pulled                                                                                          16.3s
+   ✔ f18232174bc9 Pull complete                                                                                    2.0s
+   ✔ 50f5fdc1c8b7 Pull complete                                                                                    2.5s
+   ✔ 1f4b454dccef Pull complete                                                                                   11.8s
+ ✔ op-node-minato Pulled                                                                                          18.7s
+   ✔ 0a9a5dfd008f Pull complete                                                                                    4.6s
+   ✔ 717620212625 Pull complete                                                                                   14.2s
+[+] Running 6/6
+ ✔ Network soneium-minato-node_minato              Created                                                         0.0s
+ ✔ Volume "soneium-minato-node_op-node-storage"    Created                                                         0.0s
+ ✔ Volume "soneium-minato-node_op-secrets"         Created                                                         0.0s
+ ✔ Volume "soneium-minato-node_op-geth-storage"    Created                                                         0.0s
+ ✔ Container soneium-minato-node-op-node-minato-1  Started                                                         0.6s
+ ✔ Container soneium-minato-node-op-geth-minato-1  Started                                                         0.7s
 ```
 
 
