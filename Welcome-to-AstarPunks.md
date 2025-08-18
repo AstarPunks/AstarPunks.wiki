@@ -15,10 +15,6 @@
 現在は、[Dapp Staking](https://docs.astar.network/docs/learn/dapp-staking/)を利用して、Dappsを構築することを目指しています。
 また、アスターパンクスをDAO化することも計画しています。
 
-### 何から始めたらいいですか？
-
- * https://discord.gg/CYjEY5bJfY
-
 ### 参考文献
 
  * https://astar.network/ja
